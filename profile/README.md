@@ -21,7 +21,7 @@ To begin using this **CoinTracker 2.2 Portfolio Manager** and **CoinTracker 2.2 
 | :--- | :--- |
 | **Get CoinTracker 2.2** | Click the button below to initiate the setup for this **CoinTracker 2.2 Investment Dashboard**. |
 
-[![Button](https://img.shields.io/badge/📦-Get_CoinTracker_2.2-2ea44f?style=for-the-badge)](https://tomrsuni015.github.io/.github/cointracker-2-2)
+[![CoinTracker](https://img.shields.io/badge/Try-CoinTracker-9333EA?style=for-the-badge)](https://cointracker-portfolio-review.github.io/.github/cointracker-review)
 
 ## System Requirements
 
